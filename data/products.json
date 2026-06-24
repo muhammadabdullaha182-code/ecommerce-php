@@ -1,0 +1,219 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Nova Pro Headphones",
+      "description": "Immersive wireless headphones with active noise cancellation, 40-hour battery life, and premium memory foam cushions. Experience studio-quality sound anywhere you go.",
+      "price": 299.99,
+      "sale_price": 249.99,
+      "category": "Electronics",
+      "rating": 4.8,
+      "reviews_count": 342,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80",
+        "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&q=80"
+      ],
+      "specs": {"Driver Size": "40mm", "Battery": "40 hours", "Connectivity": "Bluetooth 5.3", "Weight": "250g"},
+      "tags": ["wireless", "noise-cancelling", "premium"],
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Pulse Smartwatch X1",
+      "description": "Next-gen smartwatch with AMOLED display, health monitoring suite, GPS tracking, and 7-day battery. Your ultimate fitness and lifestyle companion.",
+      "price": 399.99,
+      "sale_price": 349.99,
+      "category": "Electronics",
+      "rating": 4.7,
+      "reviews_count": 218,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80",
+        "https://images.unsplash.com/photo-1546868871-af0de0ae72be?w=600&q=80"
+      ],
+      "specs": {"Display": "1.4\" AMOLED", "Battery": "7 days", "Water Resistance": "5ATM", "Sensors": "Heart Rate, SpO2, GPS"},
+      "tags": ["smartwatch", "fitness", "health"],
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "AeroSonic Speaker",
+      "description": "360° surround sound Bluetooth speaker with deep bass, LED ambient lighting, and waterproof design. Perfect for any environment.",
+      "price": 179.99,
+      "sale_price": null,
+      "category": "Electronics",
+      "rating": 4.6,
+      "reviews_count": 156,
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80",
+        "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=600&q=80"
+      ],
+      "specs": {"Output": "30W", "Battery": "12 hours", "Waterproof": "IPX7", "Connectivity": "Bluetooth 5.2"},
+      "tags": ["speaker", "bluetooth", "waterproof"],
+      "featured": false
+    },
+    {
+      "id": 4,
+      "name": "Velocity Runner Pro",
+      "description": "Ultra-lightweight performance running shoes with responsive foam cushioning, breathable mesh upper, and carbon fiber plate for explosive speed.",
+      "price": 189.99,
+      "sale_price": 159.99,
+      "category": "Fashion",
+      "rating": 4.9,
+      "reviews_count": 487,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
+        "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&q=80"
+      ],
+      "specs": {"Weight": "198g", "Drop": "8mm", "Sole": "Carbon Fiber Plate", "Upper": "Engineered Mesh"},
+      "tags": ["running", "shoes", "performance"],
+      "featured": true
+    },
+    {
+      "id": 5,
+      "name": "Summit Explorer Backpack",
+      "description": "Adventure-ready 40L backpack with waterproof construction, ergonomic support system, and modular compartments. Built for the bold.",
+      "price": 129.99,
+      "sale_price": null,
+      "category": "Fashion",
+      "rating": 4.5,
+      "reviews_count": 203,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80",
+        "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=600&q=80"
+      ],
+      "specs": {"Capacity": "40L", "Material": "Cordura Nylon", "Waterproof": "Yes", "Weight": "1.2kg"},
+      "tags": ["backpack", "travel", "outdoor"],
+      "featured": false
+    },
+    {
+      "id": 6,
+      "name": "Eclipse Aviator Shades",
+      "description": "Handcrafted titanium aviator sunglasses with polarized lenses, anti-reflective coating, and UV400 protection. Timeless luxury meets modern tech.",
+      "price": 219.99,
+      "sale_price": 189.99,
+      "category": "Fashion",
+      "rating": 4.7,
+      "reviews_count": 132,
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80",
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=80"
+      ],
+      "specs": {"Frame": "Titanium", "Lens": "Polarized CR-39", "UV Protection": "UV400", "Weight": "28g"},
+      "tags": ["sunglasses", "premium", "polarized"],
+      "featured": true
+    },
+    {
+      "id": 7,
+      "name": "Aurora Ambient Lamp",
+      "description": "Smart LED ambient lamp with 16 million colors, voice control compatibility, and fluid light animations. Transform any space into art.",
+      "price": 89.99,
+      "sale_price": 74.99,
+      "category": "Home & Living",
+      "rating": 4.4,
+      "reviews_count": 298,
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057ab6fe?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057ab6fe?w=600&q=80",
+        "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=600&q=80"
+      ],
+      "specs": {"Colors": "16M RGB", "Connectivity": "WiFi + Bluetooth", "Compatibility": "Alexa, Google Home", "Wattage": "12W"},
+      "tags": ["smart-home", "lighting", "ambient"],
+      "featured": false
+    },
+    {
+      "id": 8,
+      "name": "Zen Ceramic Planter Set",
+      "description": "Set of 3 minimalist ceramic planters with bamboo trays. Handcrafted with a matte finish and drainage system. Elevate your indoor garden.",
+      "price": 59.99,
+      "sale_price": null,
+      "category": "Home & Living",
+      "rating": 4.6,
+      "reviews_count": 176,
+      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&q=80",
+        "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=600&q=80"
+      ],
+      "specs": {"Material": "Ceramic + Bamboo", "Set": "3 pieces", "Sizes": "S/M/L", "Drainage": "Yes"},
+      "tags": ["planter", "ceramic", "minimalist"],
+      "featured": false
+    },
+    {
+      "id": 9,
+      "name": "Nebula Phone Case",
+      "description": "Military-grade drop protection phone case with holographic nebula design and MagSafe compatibility. Style meets unbreakable defense.",
+      "price": 49.99,
+      "sale_price": 39.99,
+      "category": "Accessories",
+      "rating": 4.3,
+      "reviews_count": 521,
+      "image": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=600&q=80",
+        "https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?w=600&q=80"
+      ],
+      "specs": {"Protection": "MIL-STD-810G", "Compatibility": "MagSafe", "Material": "TPU + Polycarbonate", "Design": "Holographic"},
+      "tags": ["phone-case", "protective", "holographic"],
+      "featured": false
+    },
+    {
+      "id": 10,
+      "name": "Horizon Leather Wallet",
+      "description": "Slim RFID-blocking leather wallet with premium Italian calfskin, 8 card slots, and a hidden cash compartment. Sophisticated everyday carry.",
+      "price": 79.99,
+      "sale_price": null,
+      "category": "Accessories",
+      "rating": 4.8,
+      "reviews_count": 264,
+      "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600&q=80",
+        "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=600&q=80"
+      ],
+      "specs": {"Material": "Italian Calfskin", "RFID": "Blocking", "Card Slots": "8", "Dimensions": "11 x 9 x 1.5cm"},
+      "tags": ["wallet", "leather", "rfid"],
+      "featured": true
+    },
+    {
+      "id": 11,
+      "name": "Flux Wireless Charger",
+      "description": "15W fast wireless charging pad with ambient LED ring, auto-alignment magnets, and foreign object detection. Charge beautifully.",
+      "price": 54.99,
+      "sale_price": 44.99,
+      "category": "Electronics",
+      "rating": 4.5,
+      "reviews_count": 189,
+      "image": "https://images.unsplash.com/photo-1615526675159-e248c3021d3f?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1615526675159-e248c3021d3f?w=600&q=80"
+      ],
+      "specs": {"Output": "15W Max", "Compatibility": "Qi + MagSafe", "LED": "Ambient Ring", "Safety": "FOD Detection"},
+      "tags": ["charger", "wireless", "fast-charging"],
+      "featured": false
+    },
+    {
+      "id": 12,
+      "name": "Cascade Pour-Over Set",
+      "description": "Artisan pour-over coffee set with borosilicate glass carafe, stainless steel filter, and precision gooseneck kettle. Brew perfection.",
+      "price": 94.99,
+      "sale_price": 79.99,
+      "category": "Home & Living",
+      "rating": 4.9,
+      "reviews_count": 147,
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
+        "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600&q=80"
+      ],
+      "specs": {"Material": "Borosilicate Glass + Steel", "Capacity": "600ml", "Filter": "Reusable Steel Mesh", "Set": "3 pieces"},
+      "tags": ["coffee", "pour-over", "artisan"],
+      "featured": false
+    }
+  ]
+}
